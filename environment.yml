@@ -1,0 +1,24 @@
+name: gwasser
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - rasterio
+  - geopandas
+  - shapely
+  - cartopy
+  - regionmask
+  - shap
+  - s3fs
+  - tqdm
+  - pip
+  - pip:
+      - mapie
